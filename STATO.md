@@ -29,6 +29,7 @@ Vedi il documento di progetto claude/stato-atlante.md: nuova scheda = schede/<sl
 ## Regole editoriali dei testi (7 novembre 2026)
 - Registro da rivista di design, impersonale. Nei testi della scheda mai la prima persona singolare ("ho trovato", "non ho verificato") né l'imperativo rivolto al lettore ("Trascina"): si scrive "si ruota trascinando".
 - Ogni dato porta la sua fonte, in breve tra parentesi nel testo. Dove la fonte manca va detto, con la formula adatta al caso e senza ricopiare sempre la stessa: lacuna ("non risultano fonti affidabili"), stima ("valore stimato, le fonti divergono"), divergenza ("X per A, Y per B"), tradizione ("secondo un aneddoto diffuso, non confermato dalle fonti elencate").
+- Dati incerti o discordanti (30 novembre 2026, richiesta di Gabri): nel testo si scrive "tra X e Y" con il valore minimo e il massimo riportati dalle fonti, seguiti dalle fonti di ciascun valore, così che il dato reale stia nell'intervallo; se in seguito emerge il valore giusto, si sostituisce. Disegni e modelli usano un valore dichiarato dentro l'intervallo. Applicato per ora alla 007; 001-006 ancora con la vecchia formula "X per A, Y per B".
 - In "Fonti e lacune": paragrafo "Lacune e divergenze" con i dati discordanti, le stime dei modelli 3D e l'elenco "Restano da verificare" per ciò che è conoscenza generale e non figura nelle fonti elencate.
 - Ogni cifra va riletta su una fonte aperta durante la sessione (fetch), non ricordata. Un "primo" (primo veicolo, prima stazione di servizio) si attribuisce a chi lo afferma.
 
