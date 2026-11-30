@@ -226,6 +226,11 @@ PHOTOS = {
    page=C+'Mercedes_35hp_by_Wilhelm_Maybach.jpg', author='Mercedes-Benz-Werkphoto', lic='pubblico dominio', licurl='',
    alt='Fotografia di fabbrica del 1901 della Mercedes 35 hp',
    cap='Mercedes 35 hp, fotografia di fabbrica del 1901.'),
+ 'oldsmobile-curved-dash-1901': dict(
+   src='https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Oldsmobile_Curved_Dash_1903-2.JPG/960px-Oldsmobile_Curved_Dash_1903-2.JPG',
+   page=C+'Oldsmobile_Curved_Dash_1903-2.JPG', author='Dr. Bernd Gross', lic='CC0 1.0', licurl=CC0,
+   alt='Oldsmobile Curved Dash del 1903',
+   cap='Oldsmobile Curved Dash, esemplare del 1903.'),
  'duryea-motor-wagon-1893': dict(
    src='https://upload.wikimedia.org/wikipedia/commons/b/ba/The_Frank_Duryea_first_prize_motor_wagon_(the_%27Chicago_Times-Herald_race%27,_november_28,_1895).jpg',
    page=C+"The_Frank_Duryea_first_prize_motor_wagon_(the_'Chicago_Times-Herald_race',_november_28,_1895).jpg", author='Scientific American, 1895', lic='pubblico dominio', licurl='',
