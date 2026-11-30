@@ -171,6 +171,33 @@ SPECS['panhard-levassor-1891'] = dict(
     gap='Il disegno della Fig. 1 non poggia su misure di fonte: passo, diametri delle ruote, telaio, sedile, motore, cambio, radiatore, catena e timone sono stime, in scala solo rispetto a se stesse.',
 )
 
+# Oldsmobile Curved Dash (1901). Da fonte (The Henry Ford, scheda 3851): passo 66 pollici (1.676 mm), lunghezza 97 (2.464 mm), altezza 56 (1.422 mm);
+# ruote da 28 pollici (711 mm, Texas Transportation Museum). Resto ricostruito.
+SPECS['oldsmobile-curved-dash-1901'] = dict(
+    title='OLDSMOBILE CURVED DASH · 1901',
+    elems=[
+        path('M-40 410Q838 330 1716 410', 'k'), path('M-40 440Q838 362 1716 440', 'm'),
+        path(ell(1676, 470, 120, 40), 'm'),
+        rect(-300, 560, 1640, 600, 'f'),
+        path('M-300 600V880H720V600Z', 'f'),
+        path('M-300 880V960H700Q720 960 720 940V880Z', 'f'),
+        path('M-300 960Q-340 1220 -250 1410Q-240 1422 -225 1422H-190Q-176 1422 -184 1405Q-250 1220 -200 960Z', 'f'),
+        path('M-200 1000Q100 1030 380 990', 'm'),
+        path('M1600 560C1980 560 2164 760 2120 960Q2090 1060 1990 1030', 'k'), path('M1600 600C1930 600 2100 780 2070 950', 'm'),
+        line(900, 600, 900, 1010, 'k'), line(900, 1010, 620, 1100, 'k'), circ(612, 1102, 16, 'm'),
+        rect(-60, 620, 560, 820, 'd'), circ(260, 720, 170, 'd'),
+        circ(380, 640, 55, 'd'), circ(0, 356, 150, 'd'), line(380, 695, 0, 506, 'd'), line(380, 585, 0, 206, 'd'),
+        wheel(0, 356, 28, 12, 34), wheel(1676, 356, 28, 12, 34),
+    ],
+    dims=[],
+    xr=(-660, 2400), top=1440,
+    calls=[(1, (2120, 960), (36, -46)), (2, (760, 1056), (-10, -62)), (3, (300, 960), (0, -62)), (4, (260, 720), (-58, -48)),
+           (5, (190, 420), (-30, 62)), (6, (1100, 360), (0, 56)), (7, (1796, 470), (40, 30))],
+    note='Profilo ricostruito',
+    cap='Disegno tecnico in scala, vista laterale, anteriore a destra. Misure da fonte (The Henry Ford; Texas Transportation Museum per le ruote): passo 1.676 mm, lunghezza 2.464 mm, altezza 1.422 mm, ruote da 711 mm; il resto è ricostruito. Il tratteggio indica motore, volano e catena, nascosti dalla cassa.',
+    gap='Il disegno della Fig. 1 usa passo, lunghezza e altezza della scheda di The Henry Ford e le ruote da 28 pollici del Texas Transportation Museum; la curva del cruscotto, la cassa, il sedile, la posizione del motore e del volano, la catena, la barra di sterzo e la forma delle molle sono ricostruiti, senza rilievo o tavola di riferimento riletti durante la sessione.',
+)
+
 BY2='https://creativecommons.org/licenses/by/2.0/'; BYSA4='https://creativecommons.org/licenses/by-sa/4.0/'; CC0='https://creativecommons.org/publicdomain/zero/1.0/'
 C='https://commons.wikimedia.org/wiki/File:'
 PHOTOS = {
