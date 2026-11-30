@@ -227,8 +227,8 @@ PHOTOS = {
    alt='Fotografia di fabbrica del 1901 della Mercedes 35 hp',
    cap='Mercedes 35 hp, fotografia di fabbrica del 1901.'),
  'oldsmobile-curved-dash-1901': dict(
-   src='https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Oldsmobile_Curved_Dash_1903-2.JPG/960px-Oldsmobile_Curved_Dash_1903-2.JPG',
-   page=C+'Oldsmobile_Curved_Dash_1903-2.JPG', author='Dr. Bernd Gross', lic='CC0 1.0', licurl=CC0,
+   src='https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Oldsmobile_Curved_Dash_1903-4.JPG/960px-Oldsmobile_Curved_Dash_1903-4.JPG',
+   page=C+'Oldsmobile_Curved_Dash_1903-4.JPG', author='Brücke-Osteuropa', lic='CC0 1.0', licurl=CC0,
    alt='Oldsmobile Curved Dash del 1903',
    cap='Oldsmobile Curved Dash, esemplare del 1903.'),
  'duryea-motor-wagon-1893': dict(
