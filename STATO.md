@@ -25,7 +25,7 @@ Lancia Lambda (1922), Citroën Traction Avant (1934), Volkswagen Typ 1 (1938), A
 - Fedeltà dei profili: ricostruzioni indicative, non rilievi (nessuna tavola o foto riletta per tracciare le sagome). Da fonte solo: 006 passo, altezza, ruote; 003 passo, ruote, altezza; 001 passo e ruote posteriori; 002 passo; 005 ruote posteriori; 004 nulla; 007 passo, lunghezza, altezza (The Henry Ford) e ruote (Texas Transportation Museum), profilo del cruscotto, cassa e sedile ricostruiti a occhio: sagoma indicativa; 008 passo, ruote (catalogo 1908), lunghezza e altezza con capote (The Henry Ford, torpedo 1909), linea della cassa, cofano, capote e parafanghi ricostruiti: sagoma indicativa, riconoscibile come torpedo Model T.
 
 ## Procedura
-Vedi il documento di progetto claude/stato-atlante.md: nuova scheda = schede/<slug>.html + schede/<slug>.js, commit su main, verifica online con fetch.
+Vedi CLAUDE.md (checklist della nuova scheda, regole, verifica). Dal 7 dicembre 2026 la scheda del lunedì (07:54, ora di Roma) la produce un'attività programmata di Claude Code nel progetto "storia dell'automobile", che legge CLAUDE.md e questo file.
 
 ## Regole editoriali dei testi (7 novembre 2026)
 - Registro da rivista di design, impersonale. Nei testi della scheda mai la prima persona singolare ("ho trovato", "non ho verificato") né l'imperativo rivolto al lettore ("Trascina"): si scrive "si ruota trascinando".
