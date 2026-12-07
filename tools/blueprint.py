@@ -198,6 +198,36 @@ SPECS['oldsmobile-curved-dash-1901'] = dict(
     gap='Il disegno della Fig. 1 usa passo, lunghezza e altezza della scheda di The Henry Ford e le ruote da 28 pollici del Texas Transportation Museum; la curva del cruscotto, la cassa, il sedile, la posizione del motore e del volano, la catena, la barra di sterzo e la forma delle molle sono ricostruiti, senza rilievo o tavola di riferimento riletti durante la sessione.',
 )
 
+# Ford Model T (1908), torpedo. Da fonte: passo 100 pollici (2.540 mm), ruote da 30 pollici (762 mm; catalogo anticipato del 1908);
+# lunghezza 134,5 pollici (3.416 mm) e altezza 83 (2.108 mm) della torpedo del 1909 (The Henry Ford, artefatto 140288). Resto ricostruito.
+SPECS['ford-model-t-1908'] = dict(
+    title='FORD MODEL T · 1908',
+    elems=[
+        rect(-400, 520, 2720, 575, 'f'),
+        path('M-450 600V1400Q-450 1460 -390 1460H-300Q-260 1460 -250 1420L-210 1200H1050Q1080 1200 1090 1240L1110 1380Q1115 1400 1135 1400H1200Q1220 1400 1225 1380L1260 1250H1860V600Z', 'f'),
+        path('M-410 1460Q-380 1950 -220 2108H1560', 'k'), line(1560, 2108, 1610, 1400, 'm'),
+        line(60, 2108, -20, 1210, 't'), line(560, 2108, 540, 1210, 't'),
+        rect(1860, 600, 1885, 1320, 'f'),
+        path('M1885 640V1110L2640 1140V640Z', 'f'),
+        path('M2640 600V1170Q2640 1200 2670 1200H2730Q2760 1200 2760 1170V600Z', 'f'),
+        *hatch(2650, 2750, 640, 1170, 40),
+        rect(1960, 640, 2560, 1060, 'd'), circ(1820, 560, 230, 'd'), line(0, 381, 1600, 520, 'd'),
+        line(2150, 650, 1560, 1370, 'k'), line(1406, 1242, 1714, 1498, 'k'),
+        rect(420, 470, 2060, 500, 'f'),
+        path(fender(2540, 381, 490, 32, 170), 'm'), path(fender(0, 381, 490, 15, 165), 'm'),
+        rect(2510, 440, 2570, 650, 'm'), rect(-30, 440, 30, 650, 'm'),
+        wheel(0, 381, 80, 12, 45), wheel(2540, 381, 75, 12, 45),
+    ],
+    dims=[],
+    xr=(-700, 3100), top=2120,
+    calls=[(1, (2720, 1000), (36, -40)), (2, (2260, 850), (0, -80)), (3, (1820, 560), (-30, 64)), (4, (1560, 1370), (-46, -40)),
+           (5, (900, 460), (0, 56)), (6, (2540, 600), (52, 24)), (7, (0, 600), (-56, -10)), (8, (900, 2108), (0, -34))],
+    note='Profilo ricostruito',
+    cap='Disegno tecnico in scala, vista laterale, anteriore a destra. Misure da fonte (catalogo del 1908; The Henry Ford per la torpedo del 1909): passo 2.540 mm, ruote da 762 mm, lunghezza 3.416 mm, altezza con la capote 2.108 mm; il resto è ricostruito. Il tratteggio indica motore, volano con cambio e tubo di spinta, nascosti.',
+    gap='Il disegno della Fig. 1 usa il passo e le ruote del catalogo del 1908 e la lunghezza e l\'altezza della torpedo del 1909 di The Henry Ford; la linea della cassa, il cofano, il radiatore, la capote, i parafanghi, il piantone, la posizione di motore, volano e tubo di spinta e la sagoma delle balestre sono ricostruiti, senza rilievo o tavola di riferimento riletti durante la sessione.',
+)
+
+BYSA2DE='https://creativecommons.org/licenses/by-sa/2.0/de/deed.it'
 BY2='https://creativecommons.org/licenses/by/2.0/'; BYSA4='https://creativecommons.org/licenses/by-sa/4.0/'; CC0='https://creativecommons.org/publicdomain/zero/1.0/'
 C='https://commons.wikimedia.org/wiki/File:'
 PHOTOS = {
@@ -231,6 +261,11 @@ PHOTOS = {
    page=C+'Oldsmobile_Curved_Dash_1903-4.JPG', author='Brücke-Osteuropa', lic='CC0 1.0', licurl=CC0,
    alt='Oldsmobile Curved Dash del 1903',
    cap='Oldsmobile Curved Dash, esemplare del 1903.'),
+ 'ford-model-t-1908': dict(
+   src='https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Ford_T,_Bj._1912_(2017-07-02_Sp).JPG/960px-Ford_T,_Bj._1912_(2017-07-02_Sp).JPG',
+   page=C+'Ford_T,_Bj._1912_(2017-07-02_Sp).JPG', author='Lothar Spurzem', lic='CC BY-SA 2.0 DE', licurl=BYSA2DE,
+   alt='Ford Model T torpedo del 1912, vista di fianco',
+   cap='Ford Model T torpedo, costruita alla fine del 1912; dalle fonti sembrerebbe già con la carrozzeria del 1913. È la stessa vettura della scheda quattro anni più tardi: passo, motore, cambio planetario e balestre trasversali sono quelli del 1908, cambiano cassa e parafanghi, e qui serve a mostrare l\'impostazione d\'insieme.'),
  'duryea-motor-wagon-1893': dict(
    src='https://upload.wikimedia.org/wikipedia/commons/b/ba/The_Frank_Duryea_first_prize_motor_wagon_(the_%27Chicago_Times-Herald_race%27,_november_28,_1895).jpg',
    page=C+"The_Frank_Duryea_first_prize_motor_wagon_(the_'Chicago_Times-Herald_race',_november_28,_1895).jpg", author='Scientific American, 1895', lic='pubblico dominio', licurl='',
